@@ -1,5 +1,6 @@
 console.log("We will study about Arrays in JS");
-//Initializing array-------------------------------------------
+//Initializing array---     
+// ----------------------------------------
 let arr=[1,23,9,56,89,3];
 let brr= new Array(8723,"3443",3431,4,"34wef")
 //Printing array
